@@ -1,0 +1,12 @@
+{
+  "name": "signaldesk-soc-labs",
+  "private": true,
+  "type": "module",
+  "author": "Vatsal Nayak",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "start": "node scripts/local.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  }
+}
